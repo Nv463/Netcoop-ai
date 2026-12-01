@@ -1,0 +1,316 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:netcoop:ndep:report:1.2.0",
+  "title": "NDEP StructuredDiagnosis v1.2.0 (draft)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "incident_id",
+    "revision",
+    "status",
+    "suspected_root_cause",
+    "confidence_category",
+    "affected_devices",
+    "supporting_evidence",
+    "alternative_causes",
+    "recommended_actions",
+    "evidence_sources",
+    "limitations",
+    "evidence_snapshot_id",
+    "topology_snapshot_id",
+    "engine_version",
+    "data_mode",
+    "generated_at"
+  ],
+  "properties": {
+    "schema_version": {
+      "enum": [
+        "1.0.0",
+        "1.1.0",
+        "1.2.0"
+      ]
+    },
+    "incident_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "enum": [
+        "diagnosed",
+        "ambiguous",
+        "insufficient_evidence",
+        "unknown_fault",
+        "healthy",
+        "operational_error"
+      ]
+    },
+    "suspected_root_cause": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "1.2.0. Calibrated probability that this conclusion is correct, measured on a held-out evaluation set for the same (status, confidence_category); see confidence_basis. null when no calibration applies."
+    },
+    "confidence_category": {
+      "enum": [
+        "high_support",
+        "moderate_support",
+        "ambiguous",
+        "insufficient",
+        "not_applicable"
+      ]
+    },
+    "confidence_basis": {
+      "type": "object",
+      "required": [
+        "method"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "empirical_heldout",
+            "none"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        },
+        "calibration_version": {
+          "type": "string"
+        },
+        "conclusion": {
+          "type": "string"
+        },
+        "n": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "correct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "wilson_95": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "estimator": {
+          "type": "string"
+        },
+        "set": {
+          "type": "string"
+        },
+        "evaluation_method": {
+          "type": "string"
+        },
+        "meaning": {
+          "type": "string"
+        },
+        "caveats": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "1.2.0. How confidence was obtained (or why it is null)."
+    },
+    "affected_devices": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "supporting_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "observation_id",
+          "finding_id",
+          "metric",
+          "value",
+          "unit",
+          "interpretation"
+        ],
+        "properties": {
+          "observation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "finding_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "metric": {
+            "type": "string"
+          },
+          "value": {
+            "type": [
+              "number",
+              "string",
+              "boolean"
+            ]
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "interpretation": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "alternative_causes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "recommended_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_sources": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "topology_snapshot_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "engine_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "data_mode": {
+      "enum": [
+        "synthetic",
+        "recorded",
+        "emulated",
+        "live",
+        "mock"
+      ]
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "transport": {
+      "enum": [
+        "a2a",
+        "in-process"
+      ],
+      "description": "How specialist tasks were exchanged. 'in-process' is only used by tests/evaluation baselines."
+    },
+    "root_causes": {
+      "type": "array",
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "hypothesis_id",
+          "fault_type",
+          "location",
+          "support"
+        ],
+        "properties": {
+          "hypothesis_id": {
+            "type": "string"
+          },
+          "fault_type": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          },
+          "support": {
+            "type": "string"
+          },
+          "affected_scope": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "verification": {
+      "type": "object"
+    },
+    "coverage": {
+      "type": "object"
+    },
+    "agent_contributions": {
+      "type": "object"
+    },
+    "unexplained_symptoms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "decision_basis": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "knowledge_versions": {
+      "type": "object"
+    },
+    "explanation": {
+      "type": "string",
+      "description": "Human-readable summary generated deterministically from the fields above; adds no facts."
+    }
+  },
+  "description": "confidence_category is a documented SUPPORT category (see docs/05), not a probability. 1.1.0 adds optional structured fields; all 1.0.0 required fields are unchanged."
+}

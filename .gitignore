@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.egg-info/
+dist/
+build/
+var/
+data/heldout/
+eval-ci/
+data/heldout-v2/
+data/heldout-v3/
+backups/
+release/

@@ -1,0 +1,1478 @@
+{
+  "affected_devices": [
+    "AP-2-1"
+  ],
+  "agent_contributions": {
+    "connectivity-agent": [
+      "F-0482c1962afa34a1d534f902",
+      "F-092b1b6f5d65f1ea8b5c5a16",
+      "F-0de5aa59e19abcb5dea4291d",
+      "F-1bbc9673fe358bc02db0b045",
+      "F-38f23682a94aa1276ae49e23",
+      "F-400881684fd542106fc7a30e",
+      "F-55767113effb0d9984944044",
+      "F-6afbf990e629feeb1a49d6f7",
+      "F-6b3878e296d5c07df20d1501",
+      "F-6d250d1f525a655d7c6d64b0",
+      "F-6f6dfae446fffc52ea00ccd8",
+      "F-70dac0c97e63938a957a1086",
+      "F-783f1dc2c0b7deeb0e8a0351",
+      "F-7da066d42b000ede555fde62",
+      "F-7fdf3212b0e011557574915a",
+      "F-802c20da4bda4defad9fda68",
+      "F-80c54cc70bd94046a9477027",
+      "F-879cab52253fee6655f8bd1d",
+      "F-8ee7f59e898be3e1779d858b",
+      "F-923fb89a55295bd85e19d37b",
+      "F-a2d5e852426d2666ecd286ab",
+      "F-a53f910624e923d04f09e322",
+      "F-ac7625e4329ff4dd58d680a0",
+      "F-c010045162ee569b24c29d31",
+      "F-c6f5dd272a0759785e90fcb8",
+      "F-d6c7d2b3ee3a753f27338fc0",
+      "F-ebbca462cec453133261b05b",
+      "F-f01a0175f311c667a271bd6c",
+      "F-fe1ce224b49cc3422b46058a"
+    ],
+    "infrastructure-agent": [
+      "F-016fa432c8f6def7c80b7aa6",
+      "F-04be7896d97472c7614a7a69",
+      "F-17daca4e3ea12b7b9014d035",
+      "F-2f689afa66101fc99baca6a8",
+      "F-2f81f6dca82623b85d11238c",
+      "F-32f8c9d22578db4517d29653",
+      "F-3618fa285879e07580f3e428",
+      "F-36fb5675249362f24850e9ad",
+      "F-376f070c85029c4547bd84ad",
+      "F-483e1866a69d7e12f7e61637",
+      "F-53ef8a412d6a1c8131ff0e5d",
+      "F-5546fad2d9da44a362a45fc4",
+      "F-6064ed6e2d439e9dd9b05a4f",
+      "F-61cb2719959cb80a8f8afdb2",
+      "F-637104ba967f7dc34721a1e5",
+      "F-6f3dc5e19d3a5cb02763eced",
+      "F-763c53a1f93e1784310a892c",
+      "F-7bce197f17a07fb07a56e584",
+      "F-7fba413a7d975676f55c2eb0",
+      "F-819cf2807189442873f1c24d",
+      "F-974a22213d184eddc83637f1",
+      "F-994d5ea093ce6c8c6997b079",
+      "F-9aa137d7eef351108807ac19",
+      "F-9c6bd00cdfe2dd1b5a9aecd9",
+      "F-9e37f9563142b85d72a5ceec",
+      "F-9e4e0f2f6be66f9e7ba289c4",
+      "F-a42c6d3a35a33434e6ebf6b8",
+      "F-a7019761ff25eec25369fbc9",
+      "F-a7eb37247c86083363b848dd",
+      "F-aaabf023cdf2de2ae0bc576f",
+      "F-ab8ee0ed11f9257762489b21",
+      "F-b1270ccc0f8bc71565376c1b",
+      "F-b3b8584f2adac9a3a3db7354",
+      "F-ba8ccd1a4136e9076ad25956",
+      "F-bc00056d6e96a362bfdd29bd",
+      "F-c0d98986d7aff4d617a504c4",
+      "F-c1ad6738f87a696f937dedac",
+      "F-c3c8c7331fdf165eec8c2451",
+      "F-c4d67a75eab95161ac36dcaf",
+      "F-cf27abc39300cb96ff53d25c",
+      "F-d806f4c038181338fa1cfb0c",
+      "F-da53a5fda367cb758d90f6a3",
+      "F-dae913ece33a305cd8d86783",
+      "F-dd5a8e21f4e0e894a45716c2",
+      "F-de1c94d095f4dc490d5ee023",
+      "F-e25ccca9ceeed8ea9917e3a1",
+      "F-eba2be22b5a44c5f0ca6c14c",
+      "F-f20eb7873b5ecc8933b60911",
+      "F-f214185d4589d7c592991277",
+      "F-fc2d22e6831611d0719fd037"
+    ],
+    "performance-agent": [
+      "F-09c82ed4b4c1688e2d1b4435",
+      "F-0b0763a27c3081d3bb40b7b9",
+      "F-15c48f8669069b2e386352d2",
+      "F-1a759283da30c7d20a4d70cf",
+      "F-24667111d923974e11e1eaac",
+      "F-330ac52edce8b5564d143fcd",
+      "F-3d12daa51f954be6292bf6f9",
+      "F-558161296023331da65a181b",
+      "F-5e63fbfafb68905f9ba89743",
+      "F-6b5f39bbf19fef9f3f7239ad",
+      "F-6f033f45c55e9b206be0ac74",
+      "F-732912638822802125f46ffc",
+      "F-740723fb94b4d04a883e5276",
+      "F-7b6b97f770c1d966df00ae4e",
+      "F-80048a78c03740cc8e7749d9",
+      "F-8018c6c6e1407d0f76e6409f",
+      "F-826c5ca1b9dc211cb1112da0",
+      "F-88f004204095ab2fb1edce50",
+      "F-8a07bf9fdbe0fa81ba237971",
+      "F-8aa0f7f2e4a2970394e7b800",
+      "F-8bfcba871052dd5dad0b7599",
+      "F-902052a1a0fd68348e5d9cb8",
+      "F-932be196dd8a7c99ea45f766",
+      "F-9418a32b5034e54b5496b92b",
+      "F-9e7206ad79bbcfcd707877fd",
+      "F-9f4e6fc7e33880f65b317184",
+      "F-a02c1411c48b8d94960a1694",
+      "F-aed0d3664b4804c7057d90de",
+      "F-b36abe376dd8cb844a8b356f",
+      "F-b635a6178703d4c40bb31704",
+      "F-b7181b8c6c39baef979d10c2",
+      "F-c65c4239d2486607f79b7ff0",
+      "F-c6e346835a2b216dc5649c1c",
+      "F-c8466bbc174bf1bb6200a953",
+      "F-cbf9935b10661f72da4fc86b",
+      "F-cc8afe8d21840a9042cc6d91",
+      "F-cf4ddc63d3b44d7787646967",
+      "F-d46a3343587faa42018bec3c",
+      "F-d9bee5535f76d0a7575fb830",
+      "F-e2bb2e2cef9abc23439207d2",
+      "F-e3377756a4432e38d907b174",
+      "F-e73754fb79c44ea3cb4a7770",
+      "F-eac2de534c9d969c25d7ca30",
+      "F-eb48106e60003be79677f696",
+      "F-ee73eed2118fd4f9793329af",
+      "F-f3841ec59f6e277ae44cea4d",
+      "F-f634fcb3b2de36691692be51",
+      "F-fab68ade851cc43a3ad841fb"
+    ]
+  },
+  "alternative_causes": [
+    "DEVICE_DOWN at ACC-2-1 (ruled out: signature ['DEVICE_DOWN_STATE'] observed normal at ACC-2-1)",
+    "DEVICE_DOWN at DIST-2 (ruled out: signature ['DEVICE_DOWN_STATE'] observed normal at DIST-2)",
+    "DEVICE_DOWN at CORE-1 (ruled out: signature ['DEVICE_DOWN_STATE'] observed normal at CORE-1)",
+    "LINK_OR_PATH_FAILURE at DIST-2:ge0/1 (ruled out: signature ['INTERFACE_DOWN'] observed normal at DIST-2:ge0/1)",
+    "LINK_OR_PATH_FAILURE at CORE-1:ge0/2 (ruled out: signature ['INTERFACE_DOWN'] observed normal at CORE-1:ge0/2)",
+    "INTERFACE_DEGRADATION at ACC-2-1:ge1/1 (ruled out: signature ['CRC_ERRORS'] observed normal at ACC-2-1:ge1/1)",
+    "LINK_CONGESTION at ACC-2-1:ge1/1 (ruled out: signature ['HIGH_LINK_UTILIZATION'] observed normal at ACC-2-1:ge1/1)",
+    "DEVICE_CPU_OVERLOAD at ACC-2-1 (ruled out: signature ['HIGH_CPU'] observed normal at ACC-2-1)"
+  ],
+  "confidence": 0.97,
+  "confidence_basis": {
+    "calibration_version": "confidence-calibration/1",
+    "caveats": [
+      "Measured on synthetic scenarios from the project's own generator (same authors as the engine); not validated on real networks or on other data sources",
+      "Small samples: see n and the 95 % interval for each category"
+    ],
+    "conclusion": "diagnosed|high_support",
+    "correct": 30,
+    "estimator": "laplace (k+1)/(n+2), interval: Wilson 95 %",
+    "evaluation_method": "D_full",
+    "meaning": "Probability that a conclusion of this status and support category is correct, estimated as (k+1)/(n+2) from how often the same conclusion was correct on a held-out evaluation set.",
+    "method": "empirical_heldout",
+    "n": 30,
+    "set": "heldout-v3",
+    "wilson_95": [
+      0.886,
+      1
+    ]
+  },
+  "confidence_category": "high_support",
+  "coverage": {
+    "agents_available": [
+      "connectivity-agent",
+      "infrastructure-agent",
+      "performance-agent"
+    ],
+    "agents_configured": [
+      "connectivity-agent",
+      "infrastructure-agent",
+      "performance-agent"
+    ],
+    "agents_failed": {},
+    "agents_responded": [
+      "connectivity-agent",
+      "infrastructure-agent",
+      "performance-agent"
+    ],
+    "per_agent": {
+      "connectivity-agent": {
+        "claims": {
+          "absent": 28,
+          "present": 1,
+          "unknown": 0
+        },
+        "fresh_observations": 145,
+        "metrics_received": {
+          "dhcp_lease_failure_rate": 44,
+          "dns_query_failure_rate": 44,
+          "reachability": 231
+        },
+        "no_data_for_metrics": [],
+        "quarantined_ignored": 0,
+        "stale_ignored": 174,
+        "subjects": 25
+      },
+      "infrastructure-agent": {
+        "claims": {
+          "absent": 48,
+          "present": 2,
+          "unknown": 0
+        },
+        "fresh_observations": 245,
+        "metrics_received": {
+          "cpu_utilization": 77,
+          "crc_errors": 110,
+          "device_status": 165,
+          "interface_status": 110,
+          "memory_utilization": 77,
+          "rssi": 3,
+          "snr": 3,
+          "wireless_retry_rate": 3
+        },
+        "no_data_for_metrics": [
+          "interface_errors"
+        ],
+        "quarantined_ignored": 0,
+        "stale_ignored": 303,
+        "subjects": 18
+      },
+      "performance-agent": {
+        "claims": {
+          "absent": 47,
+          "present": 1,
+          "unknown": 0
+        },
+        "fresh_observations": 240,
+        "metrics_received": {
+          "jitter": 102,
+          "latency": 102,
+          "link_utilization": 110,
+          "packet_loss": 110,
+          "queue_drops": 110
+        },
+        "no_data_for_metrics": [
+          "queue_drops_rate",
+          "throughput"
+        ],
+        "quarantined_ignored": 0,
+        "stale_ignored": 294,
+        "subjects": 20
+      }
+    }
+  },
+  "data_mode": "synthetic",
+  "decision_basis": [
+    "H-DEVICE_DOWN-AP-2-1: signature observed (F-32f8c9d22578db4517d29653); explains 4 symptom finding(s) using 4 independent source(s) (20 sample lineage group(s))."
+  ],
+  "engine_version": "stear/0.1",
+  "evidence_snapshot_id": "SNAP-aca594c2210ba3a40c3fd3d7338211bd",
+  "evidence_sources": [
+    "connectivity-agent",
+    "infrastructure-agent",
+    "performance-agent"
+  ],
+  "explanation": "Probable root cause: DEVICE_DOWN at AP-2-1 (high support). Affected: AP-2-1. Based on 60 evidence item(s) from connectivity-agent, infrastructure-agent, performance-agent. Verification: 1 targeted check(s) requested, 1 returned new evidence. Alternatives considered: 8.",
+  "generated_at": "2026-11-01T02:17:40.618401Z",
+  "hypotheses": [
+    {
+      "contradictions": [],
+      "explained_findings": [
+        "F-32f8c9d22578db4517d29653",
+        "F-3d12daa51f954be6292bf6f9",
+        "F-bc00056d6e96a362bfdd29bd",
+        "F-fe1ce224b49cc3422b46058a"
+      ],
+      "fault_type": "DEVICE_DOWN",
+      "hypothesis_id": "H-DEVICE_DOWN-AP-2-1",
+      "impact_scope": [
+        "AP-2-1"
+      ],
+      "independent_lineage_groups": 20,
+      "independent_sources": 4,
+      "location": "AP-2-1",
+      "location_subject": {
+        "device_id": "AP-2-1"
+      },
+      "missing_discriminators": [],
+      "rank": 1,
+      "reasons": [],
+      "signature_findings": [
+        "F-32f8c9d22578db4517d29653"
+      ],
+      "status": "confirmed",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9",
+        "F-bc00056d6e96a362bfdd29bd",
+        "F-fe1ce224b49cc3422b46058a"
+      ],
+      "fault_type": "LINK_OR_PATH_FAILURE",
+      "hypothesis_id": "H-LINK_OR_PATH_FAILURE-ACC-2-1:ge1/1",
+      "impact_scope": [
+        "ACC-2-1",
+        "AP-2-1"
+      ],
+      "independent_lineage_groups": 15,
+      "independent_sources": 3,
+      "location": "ACC-2-1:ge1/1",
+      "location_subject": {
+        "device_id": "ACC-2-1",
+        "interface_id": "ge1/1"
+      },
+      "missing_discriminators": [],
+      "rank": 2,
+      "reasons": [],
+      "signature_findings": [
+        "F-bc00056d6e96a362bfdd29bd"
+      ],
+      "status": "confirmed",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "DEVICE_CPU_OVERLOAD",
+      "hypothesis_id": "H-DEVICE_CPU_OVERLOAD-AP-2-1",
+      "impact_scope": [
+        "AP-2-1"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "AP-2-1",
+      "location_subject": {
+        "device_id": "AP-2-1"
+      },
+      "missing_discriminators": [
+        {
+          "claim": "HIGH_CPU",
+          "subject": {
+            "device_id": "AP-2-1"
+          }
+        }
+      ],
+      "rank": 3,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "plausible",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "WEAK_WIFI_SIGNAL",
+      "hypothesis_id": "H-WEAK_WIFI_SIGNAL-AP-2-1",
+      "impact_scope": [
+        "AP-2-1"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "AP-2-1",
+      "location_subject": {
+        "device_id": "AP-2-1"
+      },
+      "missing_discriminators": [
+        {
+          "claim": "WEAK_SIGNAL",
+          "subject": {
+            "device_id": "AP-2-1"
+          }
+        }
+      ],
+      "rank": 4,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "plausible",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "WIRELESS_INTERFERENCE",
+      "hypothesis_id": "H-WIRELESS_INTERFERENCE-AP-2-1",
+      "impact_scope": [
+        "AP-2-1"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "AP-2-1",
+      "location_subject": {
+        "device_id": "AP-2-1"
+      },
+      "missing_discriminators": [
+        {
+          "claim": "LOW_SNR",
+          "subject": {
+            "device_id": "AP-2-1"
+          }
+        },
+        {
+          "claim": "WEAK_SIGNAL",
+          "subject": {
+            "device_id": "AP-2-1"
+          }
+        }
+      ],
+      "rank": 5,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "plausible",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['DEVICE_DOWN_STATE'] observed normal at ACC-2-1",
+        "UNREACHABLE observed normal at ACC-2-1 (F-092b1b6f5d65f1ea8b5c5a16) contradicts DEVICE_DOWN"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9",
+        "F-bc00056d6e96a362bfdd29bd",
+        "F-fe1ce224b49cc3422b46058a"
+      ],
+      "fault_type": "DEVICE_DOWN",
+      "hypothesis_id": "H-DEVICE_DOWN-ACC-2-1",
+      "impact_scope": [
+        "ACC-2-1",
+        "AP-2-1",
+        "H-2-1-1",
+        "H-2-1-2",
+        "SEG-2-1"
+      ],
+      "independent_lineage_groups": 15,
+      "independent_sources": 3,
+      "location": "ACC-2-1",
+      "location_subject": {
+        "device_id": "ACC-2-1"
+      },
+      "missing_discriminators": [],
+      "rank": 6,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['DEVICE_DOWN_STATE'] observed normal at DIST-2",
+        "UNREACHABLE observed normal at DIST-2 (F-c010045162ee569b24c29d31) contradicts DEVICE_DOWN"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9",
+        "F-bc00056d6e96a362bfdd29bd",
+        "F-fe1ce224b49cc3422b46058a"
+      ],
+      "fault_type": "DEVICE_DOWN",
+      "hypothesis_id": "H-DEVICE_DOWN-DIST-2",
+      "impact_scope": [
+        "ACC-2-1",
+        "ACC-2-2",
+        "AP-2-1",
+        "AP-2-2",
+        "DIST-2",
+        "H-2-1-1",
+        "H-2-1-2",
+        "H-2-2-1",
+        "H-2-2-2",
+        "SEG-2-1",
+        "SEG-2-2"
+      ],
+      "independent_lineage_groups": 15,
+      "independent_sources": 3,
+      "location": "DIST-2",
+      "location_subject": {
+        "device_id": "DIST-2"
+      },
+      "missing_discriminators": [],
+      "rank": 7,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['DEVICE_DOWN_STATE'] observed normal at CORE-1",
+        "UNREACHABLE observed normal at CORE-1 (F-c6f5dd272a0759785e90fcb8) contradicts DEVICE_DOWN"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9",
+        "F-bc00056d6e96a362bfdd29bd",
+        "F-fe1ce224b49cc3422b46058a"
+      ],
+      "fault_type": "DEVICE_DOWN",
+      "hypothesis_id": "H-DEVICE_DOWN-CORE-1",
+      "impact_scope": [
+        "ACC-1-1",
+        "ACC-1-2",
+        "ACC-2-1",
+        "ACC-2-2",
+        "AP-1-1",
+        "AP-1-2",
+        "AP-2-1",
+        "AP-2-2",
+        "CORE-1",
+        "DHCP-1",
+        "DIST-1",
+        "DIST-2",
+        "DNS-1",
+        "H-1-1-1",
+        "H-1-1-2",
+        "H-1-2-1",
+        "H-1-2-2",
+        "H-2-1-1",
+        "H-2-1-2",
+        "H-2-2-1",
+        "H-2-2-2",
+        "SEG-1-1",
+        "SEG-1-2",
+        "SEG-2-1",
+        "SEG-2-2"
+      ],
+      "independent_lineage_groups": 15,
+      "independent_sources": 3,
+      "location": "CORE-1",
+      "location_subject": {
+        "device_id": "CORE-1"
+      },
+      "missing_discriminators": [],
+      "rank": 8,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['INTERFACE_DOWN'] observed normal at DIST-2:ge0/1"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9",
+        "F-fe1ce224b49cc3422b46058a"
+      ],
+      "fault_type": "LINK_OR_PATH_FAILURE",
+      "hypothesis_id": "H-LINK_OR_PATH_FAILURE-DIST-2:ge0/1",
+      "impact_scope": [
+        "ACC-2-1",
+        "AP-2-1",
+        "DIST-2",
+        "H-2-1-1",
+        "H-2-1-2",
+        "SEG-2-1"
+      ],
+      "independent_lineage_groups": 10,
+      "independent_sources": 2,
+      "location": "DIST-2:ge0/1",
+      "location_subject": {
+        "device_id": "DIST-2",
+        "interface_id": "ge0/1"
+      },
+      "missing_discriminators": [],
+      "rank": 9,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['INTERFACE_DOWN'] observed normal at CORE-1:ge0/2"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9",
+        "F-fe1ce224b49cc3422b46058a"
+      ],
+      "fault_type": "LINK_OR_PATH_FAILURE",
+      "hypothesis_id": "H-LINK_OR_PATH_FAILURE-CORE-1:ge0/2",
+      "impact_scope": [
+        "ACC-2-1",
+        "ACC-2-2",
+        "AP-2-1",
+        "AP-2-2",
+        "CORE-1",
+        "DIST-2",
+        "H-2-1-1",
+        "H-2-1-2",
+        "H-2-2-1",
+        "H-2-2-2",
+        "SEG-2-1",
+        "SEG-2-2"
+      ],
+      "independent_lineage_groups": 10,
+      "independent_sources": 2,
+      "location": "CORE-1:ge0/2",
+      "location_subject": {
+        "device_id": "CORE-1",
+        "interface_id": "ge0/2"
+      },
+      "missing_discriminators": [],
+      "rank": 10,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['CRC_ERRORS'] observed normal at ACC-2-1:ge1/1"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "INTERFACE_DEGRADATION",
+      "hypothesis_id": "H-INTERFACE_DEGRADATION-ACC-2-1:ge1/1",
+      "impact_scope": [
+        "ACC-2-1",
+        "AP-2-1"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "ACC-2-1:ge1/1",
+      "location_subject": {
+        "device_id": "ACC-2-1",
+        "interface_id": "ge1/1"
+      },
+      "missing_discriminators": [],
+      "rank": 11,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['HIGH_LINK_UTILIZATION'] observed normal at ACC-2-1:ge1/1"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "LINK_CONGESTION",
+      "hypothesis_id": "H-LINK_CONGESTION-ACC-2-1:ge1/1",
+      "impact_scope": [
+        "ACC-2-1",
+        "AP-2-1"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "ACC-2-1:ge1/1",
+      "location_subject": {
+        "device_id": "ACC-2-1",
+        "interface_id": "ge1/1"
+      },
+      "missing_discriminators": [],
+      "rank": 12,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['HIGH_CPU'] observed normal at ACC-2-1"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "DEVICE_CPU_OVERLOAD",
+      "hypothesis_id": "H-DEVICE_CPU_OVERLOAD-ACC-2-1",
+      "impact_scope": [
+        "ACC-2-1",
+        "AP-2-1",
+        "H-2-1-1",
+        "H-2-1-2",
+        "SEG-2-1"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "ACC-2-1",
+      "location_subject": {
+        "device_id": "ACC-2-1"
+      },
+      "missing_discriminators": [],
+      "rank": 13,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['CRC_ERRORS'] observed normal at DIST-2:ge0/1"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "INTERFACE_DEGRADATION",
+      "hypothesis_id": "H-INTERFACE_DEGRADATION-DIST-2:ge0/1",
+      "impact_scope": [
+        "ACC-2-1",
+        "AP-2-1",
+        "DIST-2",
+        "H-2-1-1",
+        "H-2-1-2",
+        "SEG-2-1"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "DIST-2:ge0/1",
+      "location_subject": {
+        "device_id": "DIST-2",
+        "interface_id": "ge0/1"
+      },
+      "missing_discriminators": [],
+      "rank": 14,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['HIGH_LINK_UTILIZATION'] observed normal at DIST-2:ge0/1"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "LINK_CONGESTION",
+      "hypothesis_id": "H-LINK_CONGESTION-DIST-2:ge0/1",
+      "impact_scope": [
+        "ACC-2-1",
+        "AP-2-1",
+        "DIST-2",
+        "H-2-1-1",
+        "H-2-1-2",
+        "SEG-2-1"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "DIST-2:ge0/1",
+      "location_subject": {
+        "device_id": "DIST-2",
+        "interface_id": "ge0/1"
+      },
+      "missing_discriminators": [],
+      "rank": 15,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['HIGH_CPU'] observed normal at DIST-2"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "DEVICE_CPU_OVERLOAD",
+      "hypothesis_id": "H-DEVICE_CPU_OVERLOAD-DIST-2",
+      "impact_scope": [
+        "ACC-2-1",
+        "ACC-2-2",
+        "AP-2-1",
+        "AP-2-2",
+        "DIST-2",
+        "H-2-1-1",
+        "H-2-1-2",
+        "H-2-2-1",
+        "H-2-2-2",
+        "SEG-2-1",
+        "SEG-2-2"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "DIST-2",
+      "location_subject": {
+        "device_id": "DIST-2"
+      },
+      "missing_discriminators": [],
+      "rank": 16,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['CRC_ERRORS'] observed normal at CORE-1:ge0/2"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "INTERFACE_DEGRADATION",
+      "hypothesis_id": "H-INTERFACE_DEGRADATION-CORE-1:ge0/2",
+      "impact_scope": [
+        "ACC-2-1",
+        "ACC-2-2",
+        "AP-2-1",
+        "AP-2-2",
+        "CORE-1",
+        "DIST-2",
+        "H-2-1-1",
+        "H-2-1-2",
+        "H-2-2-1",
+        "H-2-2-2",
+        "SEG-2-1",
+        "SEG-2-2"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "CORE-1:ge0/2",
+      "location_subject": {
+        "device_id": "CORE-1",
+        "interface_id": "ge0/2"
+      },
+      "missing_discriminators": [],
+      "rank": 17,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['HIGH_LINK_UTILIZATION'] observed normal at CORE-1:ge0/2"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "LINK_CONGESTION",
+      "hypothesis_id": "H-LINK_CONGESTION-CORE-1:ge0/2",
+      "impact_scope": [
+        "ACC-2-1",
+        "ACC-2-2",
+        "AP-2-1",
+        "AP-2-2",
+        "CORE-1",
+        "DIST-2",
+        "H-2-1-1",
+        "H-2-1-2",
+        "H-2-2-1",
+        "H-2-2-2",
+        "SEG-2-1",
+        "SEG-2-2"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "CORE-1:ge0/2",
+      "location_subject": {
+        "device_id": "CORE-1",
+        "interface_id": "ge0/2"
+      },
+      "missing_discriminators": [],
+      "rank": 18,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    },
+    {
+      "contradictions": [
+        "signature ['HIGH_CPU'] observed normal at CORE-1"
+      ],
+      "explained_findings": [
+        "F-3d12daa51f954be6292bf6f9"
+      ],
+      "fault_type": "DEVICE_CPU_OVERLOAD",
+      "hypothesis_id": "H-DEVICE_CPU_OVERLOAD-CORE-1",
+      "impact_scope": [
+        "ACC-1-1",
+        "ACC-1-2",
+        "ACC-2-1",
+        "ACC-2-2",
+        "AP-1-1",
+        "AP-1-2",
+        "AP-2-1",
+        "AP-2-2",
+        "CORE-1",
+        "DHCP-1",
+        "DIST-1",
+        "DIST-2",
+        "DNS-1",
+        "H-1-1-1",
+        "H-1-1-2",
+        "H-1-2-1",
+        "H-1-2-2",
+        "H-2-1-1",
+        "H-2-1-2",
+        "H-2-2-1",
+        "H-2-2-2",
+        "SEG-1-1",
+        "SEG-1-2",
+        "SEG-2-1",
+        "SEG-2-2"
+      ],
+      "independent_lineage_groups": 5,
+      "independent_sources": 1,
+      "location": "CORE-1",
+      "location_subject": {
+        "device_id": "CORE-1"
+      },
+      "missing_discriminators": [],
+      "rank": 19,
+      "reasons": [],
+      "signature_findings": [],
+      "status": "contradicted",
+      "temporal_issues": []
+    }
+  ],
+  "incident_id": "INC-937efd2aa1194ce1",
+  "knowledge_versions": {
+    "detector_rules": "detector-rules/1",
+    "fault_library": "fault-library/3"
+  },
+  "limitations": [
+    "confidence_category is a documented support category, not a probability",
+    "confidence 0.97 = how often this conclusion (diagnosed, high_support) was correct on the synthetic held-out set heldout-v3 (30/30); not validated on other data sources",
+    "756 stale observation(s) were kept but not used as current evidence.",
+    "Data mode: synthetic; no live network was accessed"
+  ],
+  "recommended_actions": [
+    "Check power, console access and last logs of AP-2-1",
+    "Confirm the outage scope and whether redundant devices took over"
+  ],
+  "revision": 1,
+  "root_causes": [
+    {
+      "affected_scope": [
+        "AP-2-1"
+      ],
+      "fault_type": "DEVICE_DOWN",
+      "hypothesis_id": "H-DEVICE_DOWN-AP-2-1",
+      "location": "AP-2-1",
+      "support": "high_support"
+    }
+  ],
+  "run_id": "RUN-7231117d6cdc42da",
+  "schema_version": "1.2.0",
+  "status": "diagnosed",
+  "supporting_evidence": [
+    {
+      "finding_id": "F-32f8c9d22578db4517d29653",
+      "interpretation": "DEVICE_DOWN_STATE observed by infrastructure-agent at device=AP-2-1",
+      "metric": "device_status",
+      "observation_id": "OBS-1781606e09a9cf05cac3a0377fe5f73e",
+      "unit": "state",
+      "value": "down"
+    },
+    {
+      "finding_id": "F-32f8c9d22578db4517d29653",
+      "interpretation": "DEVICE_DOWN_STATE observed by infrastructure-agent at device=AP-2-1",
+      "metric": "device_status",
+      "observation_id": "OBS-343ae8e58bc4cdf3cfe10e29c9457238",
+      "unit": "state",
+      "value": "down"
+    },
+    {
+      "finding_id": "F-32f8c9d22578db4517d29653",
+      "interpretation": "DEVICE_DOWN_STATE observed by infrastructure-agent at device=AP-2-1",
+      "metric": "device_status",
+      "observation_id": "OBS-97a6a9e268608804ae1eb906a4ec1603",
+      "unit": "state",
+      "value": "down"
+    },
+    {
+      "finding_id": "F-32f8c9d22578db4517d29653",
+      "interpretation": "DEVICE_DOWN_STATE observed by infrastructure-agent at device=AP-2-1",
+      "metric": "device_status",
+      "observation_id": "OBS-db7ce0851dc2ee562312af1c56ad963c",
+      "unit": "state",
+      "value": "down"
+    },
+    {
+      "finding_id": "F-3d12daa51f954be6292bf6f9",
+      "interpretation": "PACKET_LOSS observed by performance-agent at device=AP-2-1",
+      "metric": "packet_loss",
+      "observation_id": "OBS-1af5ef4e0c944f71ae04a7b084911793",
+      "unit": "percent",
+      "value": 100
+    },
+    {
+      "finding_id": "F-3d12daa51f954be6292bf6f9",
+      "interpretation": "PACKET_LOSS observed by performance-agent at device=AP-2-1",
+      "metric": "packet_loss",
+      "observation_id": "OBS-44aa1e18ef242b91f7ad951f19d6696b",
+      "unit": "percent",
+      "value": 100
+    },
+    {
+      "finding_id": "F-3d12daa51f954be6292bf6f9",
+      "interpretation": "PACKET_LOSS observed by performance-agent at device=AP-2-1",
+      "metric": "packet_loss",
+      "observation_id": "OBS-b84133c7972baeb481a98ef3220b5b01",
+      "unit": "percent",
+      "value": 100
+    },
+    {
+      "finding_id": "F-3d12daa51f954be6292bf6f9",
+      "interpretation": "PACKET_LOSS observed by performance-agent at device=AP-2-1",
+      "metric": "packet_loss",
+      "observation_id": "OBS-c22809a6f1971e1e6e0dfdb3e03fda96",
+      "unit": "percent",
+      "value": 100
+    },
+    {
+      "finding_id": "F-bc00056d6e96a362bfdd29bd",
+      "interpretation": "INTERFACE_DOWN observed by infrastructure-agent at device=ACC-2-1|interface=ge1/1",
+      "metric": "interface_status",
+      "observation_id": "OBS-21caf65b1785bc4e8f5059b2c70c5896",
+      "unit": "state",
+      "value": "down"
+    },
+    {
+      "finding_id": "F-bc00056d6e96a362bfdd29bd",
+      "interpretation": "INTERFACE_DOWN observed by infrastructure-agent at device=ACC-2-1|interface=ge1/1",
+      "metric": "interface_status",
+      "observation_id": "OBS-21d57cee089dae790b94e83ccba2d4b9",
+      "unit": "state",
+      "value": "down"
+    },
+    {
+      "finding_id": "F-bc00056d6e96a362bfdd29bd",
+      "interpretation": "INTERFACE_DOWN observed by infrastructure-agent at device=ACC-2-1|interface=ge1/1",
+      "metric": "interface_status",
+      "observation_id": "OBS-c1127453b5d25f63488bd7edc6eb0fa3",
+      "unit": "state",
+      "value": "down"
+    },
+    {
+      "finding_id": "F-bc00056d6e96a362bfdd29bd",
+      "interpretation": "INTERFACE_DOWN observed by infrastructure-agent at device=ACC-2-1|interface=ge1/1",
+      "metric": "interface_status",
+      "observation_id": "OBS-d041c3a76806284d6001726069929bed",
+      "unit": "state",
+      "value": "down"
+    },
+    {
+      "finding_id": "F-fe1ce224b49cc3422b46058a",
+      "interpretation": "UNREACHABLE observed by connectivity-agent at device=AP-2-1",
+      "metric": "reachability",
+      "observation_id": "OBS-4701c89bb57bcc51a019e06c997dcf74",
+      "unit": "boolean",
+      "value": false
+    },
+    {
+      "finding_id": "F-fe1ce224b49cc3422b46058a",
+      "interpretation": "UNREACHABLE observed by connectivity-agent at device=AP-2-1",
+      "metric": "reachability",
+      "observation_id": "OBS-b812100f3b2a15e693453dddf6b34db6",
+      "unit": "boolean",
+      "value": false
+    },
+    {
+      "finding_id": "F-fe1ce224b49cc3422b46058a",
+      "interpretation": "UNREACHABLE observed by connectivity-agent at device=AP-2-1",
+      "metric": "reachability",
+      "observation_id": "OBS-f4daabe71131e7579abc714dfc632575",
+      "unit": "boolean",
+      "value": false
+    },
+    {
+      "finding_id": "F-fe1ce224b49cc3422b46058a",
+      "interpretation": "UNREACHABLE observed by connectivity-agent at device=AP-2-1",
+      "metric": "reachability",
+      "observation_id": "OBS-f526885fc4fd0b2a4bda4024a3af827c",
+      "unit": "boolean",
+      "value": false
+    },
+    {
+      "finding_id": "F-016fa432c8f6def7c80b7aa6",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=DIST-1",
+      "metric": "device_status",
+      "observation_id": "OBS-08c49bf0a65c08fc836bcc342ccdddc2",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-016fa432c8f6def7c80b7aa6",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=DIST-1",
+      "metric": "device_status",
+      "observation_id": "OBS-229fa4c766e4717b5891798567b82f11",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-016fa432c8f6def7c80b7aa6",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=DIST-1",
+      "metric": "device_status",
+      "observation_id": "OBS-3454ac664b947ad55c7af4fc0752f715",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-016fa432c8f6def7c80b7aa6",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=DIST-1",
+      "metric": "device_status",
+      "observation_id": "OBS-35bec87d55c07af0acbf5a23b9142d4b",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-0482c1962afa34a1d534f902",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-2-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-0055938837a05752c0baa379c9db0f56",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-0482c1962afa34a1d534f902",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-2-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-3cc7b3bd580b4cd460b9c033dfa73262",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-0482c1962afa34a1d534f902",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-2-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-4c698b2d8016030949690bd94ecc6122",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-0482c1962afa34a1d534f902",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-2-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-9bb330362d43fb48ea702e4844797514",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-092b1b6f5d65f1ea8b5c5a16",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-2-1",
+      "metric": "reachability",
+      "observation_id": "OBS-1f9cadf928b5a9933ac4d5513da0f623",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-092b1b6f5d65f1ea8b5c5a16",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-2-1",
+      "metric": "reachability",
+      "observation_id": "OBS-2dacfc6c1e7aa454ef2a502e11d0c46d",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-092b1b6f5d65f1ea8b5c5a16",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-2-1",
+      "metric": "reachability",
+      "observation_id": "OBS-98fb9222561fdebe250c0c6f5b56350f",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-092b1b6f5d65f1ea8b5c5a16",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-2-1",
+      "metric": "reachability",
+      "observation_id": "OBS-a2f46af6bac6b47cdec4f2ba44008b90",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-0de5aa59e19abcb5dea4291d",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-1-2-2",
+      "metric": "reachability",
+      "observation_id": "OBS-6df11a189aa42973916fa2a6139a542a",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-0de5aa59e19abcb5dea4291d",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-1-2-2",
+      "metric": "reachability",
+      "observation_id": "OBS-902b8b7582c67f9a1a997c65f01878ef",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-0de5aa59e19abcb5dea4291d",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-1-2-2",
+      "metric": "reachability",
+      "observation_id": "OBS-93dfcb8dc94951da0516de86f98f0769",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-0de5aa59e19abcb5dea4291d",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-1-2-2",
+      "metric": "reachability",
+      "observation_id": "OBS-d999115c69ffcc227318e428a6f757b9",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-376f070c85029c4547bd84ad",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=ACC-2-2",
+      "metric": "device_status",
+      "observation_id": "OBS-05ab267f46ebf33d2a4486135ed4b99f",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-376f070c85029c4547bd84ad",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=ACC-2-2",
+      "metric": "device_status",
+      "observation_id": "OBS-1262259e95573e65a1cc60a08b046991",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-376f070c85029c4547bd84ad",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=ACC-2-2",
+      "metric": "device_status",
+      "observation_id": "OBS-36897aa111370e7132c6927c4f6661e6",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-376f070c85029c4547bd84ad",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=ACC-2-2",
+      "metric": "device_status",
+      "observation_id": "OBS-436d75a1a93fb223b3bd67b921888760",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-38f23682a94aa1276ae49e23",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-08d1f9efad589fa1fc53af06923ee4c7",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-38f23682a94aa1276ae49e23",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-4a33d0ac757201d05248f3e82619e3d2",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-38f23682a94aa1276ae49e23",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-57d7c61e36f10ee4663f44531d421d6c",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-38f23682a94aa1276ae49e23",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-5a4129088c1011056e6039da2061ed80",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-5546fad2d9da44a362a45fc4",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=ACC-1-1",
+      "metric": "device_status",
+      "observation_id": "OBS-1ad5bb4d7ca8410690ea7479b4fd948b",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-5546fad2d9da44a362a45fc4",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=ACC-1-1",
+      "metric": "device_status",
+      "observation_id": "OBS-23fb40e70fbf0e4ce66d0c3f13789066",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-5546fad2d9da44a362a45fc4",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=ACC-1-1",
+      "metric": "device_status",
+      "observation_id": "OBS-560e91b213d3ce62a02d78d52a38b065",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-5546fad2d9da44a362a45fc4",
+      "interpretation": "DEVICE_DOWN_STATE checked and NOT observed by infrastructure-agent at device=ACC-1-1",
+      "metric": "device_status",
+      "observation_id": "OBS-6458afd344792e7caaca60ccd396b615",
+      "unit": "state",
+      "value": "up"
+    },
+    {
+      "finding_id": "F-55767113effb0d9984944044",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-1-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-1280c435ff5c848e5b3c2abced4c1932",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-55767113effb0d9984944044",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-1-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-591dda197c011fa592f375b11ba07a0e",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-55767113effb0d9984944044",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-1-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-719de63b1f06dffc3cf39f2cf67e8294",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-55767113effb0d9984944044",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=H-1-1-1",
+      "metric": "reachability",
+      "observation_id": "OBS-d2644d8aa7d9e2ac945f195c7ca01468",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-6d250d1f525a655d7c6d64b0",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-1-2",
+      "metric": "reachability",
+      "observation_id": "OBS-21a45c3c876a28bd16fc3881c8b02545",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-6d250d1f525a655d7c6d64b0",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-1-2",
+      "metric": "reachability",
+      "observation_id": "OBS-3c2e1038937bc781820ff56213790403",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-6d250d1f525a655d7c6d64b0",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-1-2",
+      "metric": "reachability",
+      "observation_id": "OBS-500d00a8a757d7f370ce3fa7222962ed",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-6d250d1f525a655d7c6d64b0",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=ACC-1-2",
+      "metric": "reachability",
+      "observation_id": "OBS-87257d4ce6007b0d540a44f60b54d533",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-7da066d42b000ede555fde62",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at service=DNS-1",
+      "metric": "reachability",
+      "observation_id": "OBS-041a972ea8930d7cd7f31fe3a6a44f7c",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-7da066d42b000ede555fde62",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at service=DNS-1",
+      "metric": "reachability",
+      "observation_id": "OBS-2f1c1d5706a3edc4aa18683e3aabb526",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-7da066d42b000ede555fde62",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at service=DNS-1",
+      "metric": "reachability",
+      "observation_id": "OBS-4877d7f81f357560f9198537ee0c81de",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-7da066d42b000ede555fde62",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at service=DNS-1",
+      "metric": "reachability",
+      "observation_id": "OBS-5bd67564ddafca3559561c07e424fe53",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-7fdf3212b0e011557574915a",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=DIST-1",
+      "metric": "reachability",
+      "observation_id": "OBS-32bfe1e898055635379084ee0976ee5a",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-7fdf3212b0e011557574915a",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=DIST-1",
+      "metric": "reachability",
+      "observation_id": "OBS-413edfefcaebd15581a262727a28ab06",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-7fdf3212b0e011557574915a",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=DIST-1",
+      "metric": "reachability",
+      "observation_id": "OBS-611d5c822aa9df345716983221c92ef4",
+      "unit": "boolean",
+      "value": true
+    },
+    {
+      "finding_id": "F-7fdf3212b0e011557574915a",
+      "interpretation": "UNREACHABLE checked and NOT observed by connectivity-agent at device=DIST-1",
+      "metric": "reachability",
+      "observation_id": "OBS-90932efc43dcf6ed7aa04a0ca36b7b47",
+      "unit": "boolean",
+      "value": true
+    }
+  ],
+  "suspected_root_cause": "DEVICE_DOWN at AP-2-1",
+  "topology_snapshot_id": "TOPO-S19-ap-down-status-in-archive",
+  "transport": "a2a",
+  "unexplained_symptoms": [],
+  "verification": {
+    "budget": 6,
+    "challenges": [
+      {
+        "challenge_id": "CH-ff938ab2a53df8b62211540d",
+        "claim": "DEVICE_DOWN_STATE",
+        "decides": [
+          "H-DEVICE_DOWN-AP-2-1"
+        ],
+        "metric": "device_status",
+        "new_observation_ids": [
+          "OBS-470d7fba277a3a4cc62e57ed8b3748aa",
+          "OBS-14746902fff3ecde10f940c27d4ffbde",
+          "OBS-07945013d75f88d599d23669ec3e6b40",
+          "OBS-a0a83d52762a0f87116bf4b27f999ffc",
+          "OBS-9dd35239f96b0332747d3c9c9f49587f",
+          "OBS-2448ed53896a34559127033b172ed04c",
+          "OBS-d3ce57241a9995cf3397b64e1ccfa17a",
+          "OBS-0231187583828a59f0f6a5b1c9ee8490",
+          "OBS-36e687a69099be8cdda5d00920cbd989",
+          "OBS-df5cadce2fc39a8aaaed7eeab11b7978",
+          "OBS-48613228863b8d014bc9909934e9cd67",
+          "OBS-876bcfeae98f5e14192c42a1c68e4bba",
+          "OBS-10948a432e3ed9e99ea2ac3e71aaba34",
+          "OBS-e344393b26de251de0393e4a779b219f",
+          "OBS-d7b9e323747f5708693c51480dd09827",
+          "OBS-edd632ff58bcd9daa9ec512f7fbc0177",
+          "OBS-db7ce0851dc2ee562312af1c56ad963c",
+          "OBS-97a6a9e268608804ae1eb906a4ec1603",
+          "OBS-343ae8e58bc4cdf3cfe10e29c9457238",
+          "OBS-1781606e09a9cf05cac3a0377fe5f73e"
+        ],
+        "note": "Returned 11 recorded record(s) from archive scenario:S19-ap-down-status-in-archive; values are unmodified source records.",
+        "outcome": "obtained",
+        "subject": {
+          "device_id": "AP-2-1"
+        },
+        "target_agent_id": "infrastructure-agent"
+      }
+    ],
+    "checks_used": 1,
+    "enabled": true,
+    "rounds": 1,
+    "stopped_because": "leading explanation already has high support"
+  }
+}
